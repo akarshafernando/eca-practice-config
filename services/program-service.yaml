@@ -1,0 +1,15 @@
+spring:
+  mvc:
+    problemdetails:
+      enabled: true
+
+  mongodb:
+    host: localhost
+    port: 13500
+    database: eca
+    username: ${PROGRAM_DB_USERNAME}
+    password: ${PROGRAM_DB_PASSWORD}
+    authentication-database: admin
+
+server:
+  port: 8001
